@@ -240,6 +240,17 @@ The public distribution repository provides the release files and documentation.
 
 The Community Plugins installation option becomes available only after Obsidian accepts the plugin into its directory. Until then, use the production files from an officially published GitHub release for manual installation. Do not install a development or recovery-only test bundle as a production release.
 
+## Support and feedback
+
+If you have questions, encounter problems, or would like to suggest improvements, please use [GitHub Issues](https://github.com/mikeperl/obsidian-project-versioning/issues).
+
+- Questions about installation, configuration, and usage
+- Bug reports
+- Feature requests
+- General feedback
+
+Please do not include private vault contents or sensitive information.
+
 ## Support development
 
 Project Versioning is free to use. All features are available without payment.
